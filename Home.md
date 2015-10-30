@@ -1,2 +1,1 @@
 An R implementation of the Groundwater Data Analysis tool (GDA-tool) originally developed by Vince Bidwell and Lee Burbery at Lincoln Ventures Ltd (now [Lincoln Agritech](http://www.lincolnagritech.co.nz/)) as an Envirolink Project (Project No 420-NRLC50). A copy of a draft version of the Envirolink report together with a Microsoft Excel example of the tool can be found [here](https://github.com/Aqualinc/GDATools/issues/2).
-These R functions have been made into an R package and have their own repository called RGDATools
