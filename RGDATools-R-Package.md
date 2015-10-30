@@ -1,4 +1,5 @@
 This code repository has been prepared to hold the R package called "GDATools".
+Creation of the package was undertaken using [this site](http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
 
 After editing any of the code in the "local" directory, it should be committed to the local repository and then synchronised to the GitHub repository.
 
